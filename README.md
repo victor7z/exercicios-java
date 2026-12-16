@@ -29,6 +29,24 @@ Exercícios e desafios práticos que faço durante meus estudos de Java, para fo
 - Collections Framework
 - Manipulação de arquivos
 
+## 🗂️ Estrutura
+
+As pastas seguem a ordem em que estudei cada assunto. Cada módulo de POO separa as classes em `dominio/` e os programas que as executam em `teste/`.
+
+```
+src/
+├── fundamentos/          lógica: condicionais, laços, arrays
+├── poo01_classes/        classes, atributos e métodos
+├── poo02_associacao/     construtores e associação entre objetos
+├── poo03_heranca/        herança
+├── poo04_enum/           enums
+├── poo05_enum_heranca/   enums com herança e sobrescrita
+├── poo06_interfaces/     interfaces, classes abstratas e polimorfismo
+├── poo07_abstratas/      classes abstratas
+└── revisao01/            revisão geral
+    └── desafio/          desafio final da revisão (loja gamer)
+```
+
 ## 🛠️ Tecnologias
 
 Java · IntelliJ IDEA · Git e GitHub
@@ -40,7 +58,7 @@ Java · IntelliJ IDEA · Git e GitHub
    git clone https://github.com/victor7z/exercicios-java.git
    ```
 2. Abra a pasta no IntelliJ IDEA.
-3. Dentro de `src`, abra a classe que quiser e execute o método `main`.
+3. Dentro de `src`, abra a classe que quiser (nos módulos de POO, ficam em `teste/`) e execute o método `main`.
 
 ## 📌 Status
 
