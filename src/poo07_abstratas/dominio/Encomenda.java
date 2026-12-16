@@ -1,8 +1,8 @@
 package poo07_abstratas.dominio;
 
 public abstract class Encomenda {
-    protected String descricao;
-    protected double peso;
+    private String descricao;
+    private double peso;
 
     public Encomenda(String descricao, double peso){
         this.descricao = descricao;
@@ -10,4 +10,14 @@ public abstract class Encomenda {
     }
 
     public abstract double calcularFrete();
+
+    public String getDescricao(){
+        return this.descricao;
+    }
+
+    public double getPeso(){
+        return this.peso;
+    }
+
+
 }

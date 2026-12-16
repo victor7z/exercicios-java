@@ -9,7 +9,7 @@ public class Caixa extends Encomenda{
 
     @Override
     public double calcularFrete(){
-        return 10 + (2 * peso);
+        return 10 + (2 * getPeso());
     }
 
 }
