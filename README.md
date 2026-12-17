@@ -43,7 +43,7 @@ src/
 ├── poo05_enum_heranca/   enums com herança e sobrescrita
 ├── poo06_interfaces/     interfaces, classes abstratas e polimorfismo
 ├── poo07_abstratas/      classes abstratas
-└── revisao01/            revisão geral
+└── a_revisao01/            revisão geral
     └── desafio/          desafio final da revisão (loja gamer)
 ```
 
