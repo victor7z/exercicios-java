@@ -31,20 +31,22 @@ Exercícios e desafios práticos que faço durante meus estudos de Java, para fo
 
 ## 🗂️ Estrutura
 
-As pastas seguem a ordem em que estudei cada assunto. Cada módulo de POO separa as classes em `dominio/` e os programas que as executam em `teste/`.
+Os pacotes são numerados (`mXX_`) na ordem em que estudei cada assunto no curso, então aparecem sempre em sequência na IDE. Cada novo assunto ganha o próximo número (ex.: `m12_excecoes`). Cada módulo de POO separa as classes em `dominio/` e os programas que as executam em `teste/`.
 
 ```
 src/
-├── fundamentos/          lógica: condicionais, laços, arrays
-├── poo01_classes/        classes, atributos e métodos
-├── poo02_associacao/     construtores e associação entre objetos
-├── poo03_heranca/        herança
-├── poo04_enum/           enums
-├── poo05_enum_heranca/   enums com herança e sobrescrita
-├── poo06_interfaces/     interfaces, classes abstratas e polimorfismo
-├── poo07_abstratas/      classes abstratas
-└── a_revisao01/            revisão geral
-    └── desafio/          desafio final da revisão (loja gamer)
+├── m01_fundamentos/        lógica: condicionais, laços, arrays
+├── m02_poo_classes/        classes, atributos e métodos
+├── m03_poo_associacao/     construtores e associação entre objetos
+├── m04_poo_heranca/        herança
+├── m05_poo_enum/           enums
+├── m06_poo_enum_heranca/   enums com herança e sobrescrita
+├── m07_poo_interfaces/     interfaces
+├── m08_poo_abstratas/      classes abstratas
+├── m09_revisao01/          revisão geral
+│   └── desafio/            desafio final da revisão (loja gamer)
+├── m10_poo_polimorfismo/   polimorfismo
+└── m11_revisao02/          revisão (central de entregas)
 ```
 
 ## 🛠️ Tecnologias
