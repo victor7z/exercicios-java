@@ -19,7 +19,8 @@ public class LanchoneteTeste {
         }
         catch (ArithmeticException e){
             System.out.println("Não da para dividir por zero pessoas");
-        } catch (RuntimeException e) {  // esse RuntimeException tem que ficar por ultimo pois é a exception mais generica, se ele ficar em primeiro todas abaixo que extend ele sera desconsiderada e o código nem compila.
+        }
+        catch (RuntimeException e) {  // esse RuntimeException tem que ficar por ultimo pois é a exception mais generica, se ele ficar em primeiro todas abaixo que extend ele sera desconsiderada e o código nem compila.
             System.out.println("Erro inesperado");
         }
     }
